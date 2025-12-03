@@ -1,0 +1,31 @@
+button{
+    background-image: linear-gradient(to right , grey , aliceblue);
+    border-radius: 15px;
+    margin:2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+body{
+  display: flex;
+  align-items:center ;
+  justify-content:center ;
+  min-height: 80vh;
+  background-color: rgb(94, 94, 94);
+}
+
+.calc{
+   background-image: linear-gradient(to right, rgb(63, 80, 65), rgb(77, 77, 90));
+   padding: 30px;
+   border-radius: 16px;
+}
+
+button:hover{
+  transform: scale(1.12);
+  
+}
+
+.inp{|
+w;
+}
